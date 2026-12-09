@@ -1,0 +1,9 @@
+Filename: D:\Practice\Python\memory_profiler_tutorial.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+   227     73.8 MiB     73.8 MiB           1           @profile(stream=log_file)
+   228                                                 def logged():
+   229     73.8 MiB      0.0 MiB           1               return len([0] * 1_000_000)
+
+

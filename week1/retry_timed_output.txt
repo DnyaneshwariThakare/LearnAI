@@ -1,0 +1,33 @@
+17:09:46 | INFO    | fetch_ok took 0.0578 s
+17:09:46 | WARNING | fetch_flaky failed on attempt 1/3: APIError: 503 Service Unavailable
+17:09:46 | WARNING | fetch_flaky failed on attempt 2/3: APIError: 503 Service Unavailable
+17:09:47 | INFO    | fetch_flaky succeeded on attempt 3/3
+17:09:47 | INFO    | fetch_flaky took 0.7533 s
+17:09:47 | WARNING | fetch_always_fails failed on attempt 1/3: APIError: 500 Internal Server Error
+17:09:47 | WARNING | fetch_always_fails failed on attempt 2/3: APIError: 500 Internal Server Error
+17:09:47 | WARNING | fetch_always_fails failed on attempt 3/3: APIError: 500 Internal Server Error
+17:09:47 | ERROR   | fetch_always_fails gave up after 3 attempts
+17:09:47 | INFO    | fetch_always_fails took 0.7591 s
+17:09:47 | INFO    | fetch_bad_input took 0.0000 s
+17:09:47 | WARNING | always_fail failed on attempt 1/3: APIError: boom
+17:09:47 | WARNING | always_fail failed on attempt 2/3: APIError: boom
+17:09:47 | WARNING | always_fail failed on attempt 3/3: APIError: boom
+17:09:47 | ERROR   | always_fail gave up after 3 attempts
+17:09:47 | INFO    | quick took 0.0000 s
+
+--- 1. Success on first try ---
+result: {'id': 1, 'name': 'Alice'}
+
+--- 2. Fails twice, succeeds on attempt 3 ---
+result: {'id': 2, 'name': 'Bob'}
+
+--- 3. Fails every time: 3 attempts, then raises ---
+caught after retries: 500 Internal Server Error
+
+--- 4. Non-retryable error: raised immediately ---
+caught immediately: user_id must be positive
+
+--- Validation ---
+PASS: failing call was attempted exactly 3 times
+PASS: execution time was logged
+PASS: functools.wraps kept the original function name

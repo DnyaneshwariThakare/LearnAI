@@ -1,0 +1,16 @@
+[
+    {
+        "username": "octocat",
+        "name": "The Octocat",
+        "public_repos": 8,
+        "followers": 24886,
+        "fetched_at": "2026-11-02 14:30:09"
+    },
+    {
+        "username": "torvalds",
+        "name": "Linus Torvalds",
+        "public_repos": 12,
+        "followers": 330109,
+        "fetched_at": "2026-11-02 14:30:10"
+    }
+]
