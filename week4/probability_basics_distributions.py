@@ -30,7 +30,7 @@ from random import Random
 
 def main():
     seed = 42
-    number_of_flips = 1_000
+    number_of_flips = 1_000  # 1000
     probability_of_heads = 0.5
     checkpoints = (10, 50, 100, 250, 500, number_of_flips)
     rng = Random(seed)

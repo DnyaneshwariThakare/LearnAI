@@ -1,0 +1,7 @@
+MSE loss computation
+====================
+Predictions: [120.0, 160.0, 200.0, 240.0, 280.0, 320.0]
+Actual prices: [120.0, 160.0, 200.0, 240.0, 280.0, 320.0]
+Errors: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Squared errors: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+MSE = mean(squared errors) = 0.0

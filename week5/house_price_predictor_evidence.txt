@@ -1,0 +1,5 @@
+House price predictor evidence
+==============================
+Model MAE: 2.2916666666666763
+Mean baseline MAE: 99.44444444444446
+Validation: model beats the mean-price baseline.

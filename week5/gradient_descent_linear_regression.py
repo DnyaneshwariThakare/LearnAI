@@ -44,7 +44,7 @@ import numpy as np
 
 # True  -> show each chart in a window (close it to continue)
 # False -> only save the PNG files, no windows
-SHOW_PLOTS = True
+SHOW_PLOTS = False
 
 try:
     HERE = Path(__file__).parent

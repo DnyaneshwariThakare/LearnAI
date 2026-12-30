@@ -1,0 +1,15 @@
+Scratch linear regression evidence
+==================================
+step  100: weight=  26.965, bias=  20.179, loss=  171.1197
+step  200: weight=  24.832, bias=  29.311, loss=   82.3633
+step  300: weight=  23.353, bias=  35.647, loss=   39.6431
+step  400: weight=  22.326, bias=  40.042, loss=   19.0810
+step  500: weight=  21.614, bias=  43.091, loss=    9.1841
+step  600: weight=  21.120, bias=  45.207, loss=    4.4205
+step  700: weight=  20.777, bias=  46.675, loss=    2.1277
+step  800: weight=  20.539, bias=  47.693, loss=    1.0241
+step  900: weight=  20.374, bias=  48.400, loss=    0.4929
+step 1000: weight=  20.259, bias=  48.890, loss=    0.2372
+Final weight: 20.259360629526242
+Final bias: 48.88962566198009
+Final MSE: 0.23724982421785948

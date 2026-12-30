@@ -1,0 +1,9 @@
+Scikit-learn model evidence
+===========================
+Actual price | Predicted price | Absolute error
+      320.00 |           320.00 |           0.00
+      300.00 |           300.00 |           0.00
+      120.00 |           120.00 |           0.00
+
+MAE: 4.7369515717340014e-14
+Validation: predictions compared with actual test values.
