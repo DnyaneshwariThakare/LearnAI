@@ -1,0 +1,7 @@
+Confusion matrix and ROC/AUC evidence
+Confusion matrix:
+[[2 1]
+ [0 5]]
+ROC AUC: 1.0
+Plot: D:\Practice\Python\week6\plots\confusion_matrix_roc_auc.png
+Validation: ROC AUC score is greater than 0.70.
