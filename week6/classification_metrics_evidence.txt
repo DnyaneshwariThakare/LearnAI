@@ -1,0 +1,10 @@
+Classification metrics evidence
+===============================
+TP=3, TN=4, FP=2, FN=1
+Manual accuracy: 0.7
+Manual precision: 0.6
+Manual recall: 0.75
+scikit-learn accuracy: 0.7
+scikit-learn precision: 0.6
+scikit-learn recall: 0.75
+Validation: manual math matches classification_report.

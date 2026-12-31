@@ -1,0 +1,8 @@
+Logistic regression evidence
+============================
+Hours | Actual | Predicted | P(fail) | P(pass)
+  3.0 |      0 |         0 |   0.681 |  0.319
+  7.0 |      1 |         1 |   0.014 |  0.986
+  9.0 |      1 |         1 |   0.001 |  0.999
+Validation: every probability pair sums to 1.0.
+Accuracy: 100.00%
